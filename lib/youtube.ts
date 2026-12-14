@@ -6,9 +6,16 @@ export type YoutubeVideo = {
   published: string;
 };
 
-export const youtubeUpdatedAt = "2026-12-13T05:00:37.348Z";
+export const youtubeUpdatedAt = "2026-12-14T04:06:12.840Z";
 
 export const youtubeVideos: YoutubeVideo[] = [
+  {
+    "id": "2rBkk5jiiWk",
+    "title": "Los ROBOTS ya están peleando guerras.",
+    "published": "2026-12-14T00:21:16+00:00",
+    "url": "https://www.youtube.com/shorts/2rBkk5jiiWk",
+    "thumbnail": "https://i.ytimg.com/vi/2rBkk5jiiWk/hqdefault.jpg"
+  },
   {
     "id": "I-xhhoMD4CA",
     "title": "META AHORA tiene acceso a TODO.",
@@ -36,12 +43,5 @@ export const youtubeVideos: YoutubeVideo[] = [
     "published": "2026-08-26T01:08:08+00:00",
     "url": "https://www.youtube.com/shorts/-N5Wje2RlKc",
     "thumbnail": "https://i.ytimg.com/vi/-N5Wje2RlKc/hqdefault.jpg"
-  },
-  {
-    "id": "d6VDPmfnpT0",
-    "title": "Usar Google MAPS hace tu CEREBRO más PEQUEÑO",
-    "published": "2026-08-22T01:26:27+00:00",
-    "url": "https://www.youtube.com/shorts/d6VDPmfnpT0",
-    "thumbnail": "https://i.ytimg.com/vi/d6VDPmfnpT0/hqdefault.jpg"
   }
 ];
