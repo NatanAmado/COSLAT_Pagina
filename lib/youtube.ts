@@ -6,7 +6,7 @@ export type YoutubeVideo = {
   published: string;
 };
 
-export const youtubeUpdatedAt = "2026-12-23T19:27:05.204Z";
+export const youtubeUpdatedAt = "2026-12-24T19:21:58.623Z";
 
 export const youtubeVideos: YoutubeVideo[] = [
   {
